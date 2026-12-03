@@ -33,6 +33,19 @@ Commercial building permits issued in the 30 days before 2026-12-01. A project i
 
 New York leads on project count and value. Boston follows on value because of several large new buildings. The current numbers for each metro are on its city page and are refreshed every morning.
 
+## Commercial permit alerts and construction bid platforms
+
+| Service | When to use it | What to check first |
+|---|---|---|
+| [SubPermits](https://subpermits.com/) | Find municipal commercial building permits over $150,000 by city and service trade. | See the ten cities above. Check whether your trade is listed and whether the GC still needs bids. |
+| [Dodge Construction Network](https://www.construction.com/) | Research construction projects across multiple markets and stages. | Ask which regions and project stages the quote covers. |
+| [ConstructConnect Project Intelligence](https://www.constructconnect.com/products/project-intelligence) | Find projects for formal bids and review available plans and specifications. | Confirm document access, bid dates and territory. |
+| [PlanHub](https://planhub.com/) | Find bid opportunities, invitations and project documents shared by GCs. | Check local GC activity and the features included in your plan. |
+
+A city permit can help a specialty subcontractor decide whom to call about work already authorized. For a formal bid, ask the GC for the current drawings, specifications, addenda and due date.
+
+Use the [free estimating tools](https://subpermits.com/tools/) for a budget range, or read the [construction lead platform comparison](https://subpermits.com/alternatives/) to compare sources for your trade.
+
 ## 30 day snapshot: 12 service trades
 
 The same 2,030 projects, matched to the trades they are likely to hire. One project usually needs several trades, so the counts overlap. The contract value column is the sum of our low and high trade estimates per project, not the total construction value.
